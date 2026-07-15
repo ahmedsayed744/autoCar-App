@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "128356346956",
+    "project_id": "auto-car-f1d6a",
+    "storage_bucket": "auto-car-f1d6a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128356346956:android:0dad33b009155e0e3a58e9",
+        "android_client_info": {
+          "package_name": "com.example.auto_cars"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMGVylnzCka8Z7cRMWcyWaDCQBWyfU-Ko"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
